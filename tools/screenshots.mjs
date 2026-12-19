@@ -24,6 +24,7 @@ const page = await browser.newPage({
   viewport: { width: 1280, height: 900 },
   deviceScaleFactor: 2,
   colorScheme: "dark",
+  locale: "en-US", // pin it: native date inputs otherwise follow the machine (tr-TR rendered 18.09.2026)
 });
 
 await page.goto(BASE, { waitUntil: "networkidle" });
